@@ -2,7 +2,9 @@
 
 ###Summary
 
-Currently we are transferring and converting all of our webapps into docker containers hosted on Amazon's EC2 service. This is done in order to make the components and versions of our apps universal so that developers can be easily onboarded, and configs / versions do not clash. We use Jenkins to build and test our applications. Most of our Web Apps are hosted on Amazon Web Services. 
+Currently we are transferring and converting all of our webapps into docker containers hosted on Amazon's EC2 service. This is done in order to make the components and versions of our apps universal so that developers can be easily onboarded, and configs / versions do not clash. We use **Jenkins** to build and test our applications. Most of our Web Apps are hosted on Amazon Web Services. 
+
+We use **__RubyMine** as our editor of choice because not everyone knows Vim key bindings. It's a pretty good IDE at has many features such as a very useful search and replace feature, just to name a few.
 
 For all of our Rails apps, we use:
 - Rails 4
