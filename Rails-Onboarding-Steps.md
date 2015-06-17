@@ -4,7 +4,7 @@
 
 Currently we are transferring and converting all of our webapps into docker containers hosted on Amazon's EC2 service. This is done in order to make the components and versions of our apps universal so that developers can be easily onboarded, and configs / versions do not clash. We use **Jenkins** to build and test our applications. Most of our Web Apps are hosted on Amazon Web Services. 
 
-We use **__RubyMine** as our editor of choice because not everyone knows Vim key bindings. It's a pretty good IDE at has many features such as a very useful search and replace feature, just to name a few.
+We use **RubyMine** as our editor of choice because not everyone knows Vim key bindings. It's a pretty good IDE that has many features such as a very useful search and replace feature, just to name a few.
 
 For all of our Rails apps, we use:
 - Rails 4
@@ -18,7 +18,7 @@ For all of our Rails apps, we use:
 
 ####Setting up your development environment
 
-We recommend using [Thoughtbot Laptop](https://github.com/thoughtbot/laptop) but if you don't want read about it, here's a list of commands that basically install everything you need.
+We recommend using [Thoughtbot Laptop](https://github.com/thoughtbot/laptop) but if you don't want to read about it, here's a list of commands that basically install everything you need.
 
     curl --remote-name https://raw.githubusercontent.com/thoughtbot/laptop/master/mac
     less mac
