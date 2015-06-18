@@ -11,6 +11,7 @@ For all of our Rails apps, we use:
 - Ruby 2.2
 - Redis
 - Mysql / Postgresql
+- AngularJS
 - Mac OS 10.9 / 10.10(Recommended!)/ Linux (if you're so inclined)
 - rbenv (We do not like rvm. Rvm uses black voodoo magic)
 
