@@ -89,6 +89,10 @@ MySql:
     Start: mysql.server start
     Stop: mysql.server stop
 
+Redis:
+
+    Start: redis-server
+
 You can also install [Sequel Pro](http://www.sequelpro.com/) or the [Postgres app](http://postgresapp.com/). These apps make starting servers easier.
 
 Then setup your db tables:
