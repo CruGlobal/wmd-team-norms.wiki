@@ -10,6 +10,7 @@ For all of our Rails apps, we use:
 - Rails 4
 - Ruby 2.2
 - Redis
+- Rspec
 - Mysql / Postgresql
 - AngularJS
 - Mac OS 10.9 / 10.10(Recommended!)/ Linux (if you're so inclined)
@@ -105,6 +106,16 @@ Then setup your db tables:
 
     bundle exec puma
     point your browser to localhost:9292
+
+#####Running Tests
+
+There are four different test sets (sometimes some are ommitted) that we are running:
+```bash
+Regular RSpec: rspec spec/
+Poltergeist specs: rspec spec/ --tag js
+Karma: rake karma:run
+Rubocop: rubocop -R
+```
 
 #####Git Commit Conventions
 
